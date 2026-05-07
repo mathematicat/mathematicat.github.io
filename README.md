@@ -1,3 +1,3 @@
 # mathematicat.github.io
 
-testing out a thing
+A personal portfolio of my work in computer education.
