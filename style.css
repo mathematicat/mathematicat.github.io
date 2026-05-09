@@ -1,36 +1,23 @@
-.content {
-    font-family: 'Helvetica', 'Arial', sans-serif;
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
 }
 
-.location {
-    color: maroon;
-    cursor: pointer;
-    font-weight: bold;
-    position: relative;
-    display: inline;
+.space-mono-bold {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
 }
 
-.photo-op {
-    display: none;
-    margin-top: 10px;
+.space-mono-regular-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
 }
 
-.location:hover + .photo-op {
-    position: relative;
-    display: block;
-    width: 100vw;  /* 100% of the viewport width */
-    height: auto;
-    padding: 0.5rem 4rem 2rem 4rem;
-    transition: opacity 3s;
+.space-mono-bold-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
 }
-
-/*.photo-op:hover .photo-container {
-    top: 0;
-    opacity: 1;
-} */
-
-/*
-container --> content
-image-overlay --> photo-op
-overlay-box -?> photo-container
- */
